@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hayley's World preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400;75..125,700;75..125,800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#141210;--orange:#F24405;--muted:#5e5955}
+*{box-sizing:border-box}
+html{background:#fff}
+body{margin:0 auto;max-width:480px;background:#fff;color:var(--ink);font-family:Archivo,Arial,sans-serif;font-size:17px;line-height:1.45;-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;height:auto}
+a{color:inherit}
+.note{background:var(--ink);color:#fff;font-size:12px;letter-spacing:.04em;text-align:center;padding:8px 12px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:16px 18px;border-bottom:2px solid var(--ink)}
+.logo{font-weight:800;font-variation-settings:"wdth" 118;letter-spacing:-.03em;text-decoration:none;font-size:15px}
+.menu{font-weight:700;text-decoration:none;font-size:15px}
+h1,h2{margin:0;font-weight:800;font-variation-settings:"wdth" 118;letter-spacing:-.045em;line-height:.92}
+.hero{height:78vh;min-height:520px;object-fit:cover;object-position:center 18%}
+.block{padding:22px 18px 8px}
+.kicker{color:var(--orange);font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin:0 0 10px}
+h1{font-size:58px}
+.lead{margin:12px 0 0;font-size:18px}
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:18px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:52px;padding:0 10px;text-decoration:none;font-weight:800;font-variation-settings:"wdth" 112;letter-spacing:-.03em;border:2px solid var(--ink);border-radius:0}
+.btn.solid{background:var(--ink);color:#fff}
+.btn.ghost{background:#fff;color:var(--ink)}
+.btn.orange{background:var(--orange);color:#fff;border-color:var(--orange)}
+.price{color:var(--muted);font-size:14px;margin:12px 0 8px}
+.rule{height:4px;background:var(--orange);border:0;margin:22px 0}
+.book{display:grid;grid-template-columns:118px 1fr;gap:16px;align-items:start;padding:0 18px 8px}
+.book img{width:118px;height:auto}
+.book h2{font-size:40px}
+.book p{margin:10px 0 0;font-size:15px}
+.book .btn{margin-top:14px}
+.food{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-top:22px}
+.tile{position:relative;color:#fff;text-decoration:none}
+.tile img{aspect-ratio:1;object-fit:cover;height:100%}
+.tile span{position:absolute;left:10px;right:10px;bottom:10px;font-weight:800;font-variation-settings:"wdth" 112;letter-spacing:-.03em;line-height:1.05;text-shadow:0 1px 8px rgba(0,0,0,.55)}
+.tile small{display:block;font-weight:700;font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:3px}
+.club{padding:28px 18px}
+.club img.logo{width:180px;height:auto;margin-bottom:14px}
+.club h2{font-size:46px}
+.club ul{list-style:none;padding:0;margin:16px 0}
+.club li{padding:10px 0;border-top:1px solid #e6e2de}
+.club li b{display:block}
+.club li span{color:var(--muted);font-size:15px}
+.about{display:grid;gap:14px;padding:8px 18px 18px}
+.about img{aspect-ratio:4/5;object-fit:cover;object-position:center 20%}
+.about h2{font-size:42px}
+.shelf{display:flex;gap:12px;overflow-x:auto;padding:8px 18px 22px}
+.shelf a{flex:0 0 132px;text-decoration:none}
+.shelf img{width:132px;height:auto}
+.shelf b{display:block;margin-top:8px;font-size:13px}
+.plan{padding:8px 18px 48px}
+.plan h2{font-size:42px}
+form{display:grid;gap:8px;margin-top:14px}
+input{min-height:52px;border:2px solid var(--ink);border-radius:0;padding:0 12px;font:inherit}
+.fine{color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<p class="note">Preview only. hayleys.world has not changed.</p>
+<nav>
+<a class="logo" href="https://hayleys.world">HAYLEY'S WORLD.</a>
+<a class="menu" href="https://hayleys.world">Menu</a>
+</nav>
+<img class="hero" src="https://hayleys.world/photo/h8-hero.jpg" alt="Hayley Dean in her kitchen">
+<section class="block">
+<p class="kicker">Out 31 December</p>
+<h1>Hayley Dean.</h1>
+<p class="lead">Proper dinners for real life.</p>
+<div class="btns">
+<a class="btn solid" href="https://hayleys.world/new-book">Pre-order</a>
+<a class="btn ghost" href="https://hayleys.world/recipes">Cook tonight</a>
+</div>
+<p class="price">The Recipe Club, from £4.99 a month.</p>
+</section>
+<hr class="rule">
+<section class="book">
+<img src="https://hayleys.world/img/books/lighter/cover.jpg" alt="Cover of How to Make Anything Lighter">
+<div>
+<p class="kicker">The book</p>
+<h2>Lighter.</h2>
+<p>100 recipes. 500 calories or less. If the price drops before 31 December, you pay the lower one.</p>
+<a class="btn orange" href="https://hayleys.world/new-book">Get the book</a>
+</div>
+</section>
+<section class="food" aria-label="Recipes">
+<a class="tile" href="https://hayleys.world/recipes/french-onion-smash-burgers"><img src="https://hayleys.world/photo/h8-dish-1.jpg" alt="French onion smash burger"><span><small>Free</small>French onion smash burgers</span></a>
+<a class="tile" href="https://therecipeclub.co.uk/recipes/1572b1ae-38a1-45d7-8141-f7b0b3483364"><img src="https://hayleys.world/photo/h8-dish-2.jpg" alt="Creamy hot honey pasta"><span><small>In the Club</small>Hot honey pasta</span></a>
+<a class="tile" href="https://therecipeclub.co.uk/recipes/049939a7-4178-4085-ba34-63f3d9e11fc1"><img src="https://hayleys.world/photo/h8-dish-3.jpg" alt="Chicken and stuffing loaded fries"><span><small>In the Club</small>Loaded fries</span></a>
+<a class="tile" href="https://hayleys.world/recipes/slow-cooker-katsu-curry"><img src="https://hayleys.world/photo/h8-dish-4.jpg" alt="Slow cooker naked katsu curry"><span><small>Free</small>Naked katsu</span></a>
+</section>
+<section class="club">
+<img class="logo" src="https://hayleys.world/img/ff/rc-orange.png" alt="The Recipe Club">
+<h2>Dinner, planned.</h2>
+<ul>
+<li><b>600+ dinners</b><span>Tested on the family first.</span></li>
+<li><b>A weekly plan</b><span>So you are not deciding at 5pm.</span></li>
+<li><b>One shopping list</b><span>It writes itself.</span></li>
+</ul>
+<a class="btn solid" href="https://therecipeclub.co.uk/join?utm_source=hayleys.world&utm_medium=preview">Join the Club</a>
+</section>
+<section class="about">
+<img src="https://hayleys.world/photo/h8-about.jpg" alt="Hayley Dean with her two daughters">
+<div>
+<p class="kicker">About Hayley</p>
+<h2>Hi, I'm Hayley.</h2>
+<p>Sunday Times bestselling cookbook author. Five books with Penguin. Cooking proper dinners for real life.</p>
+</div>
+</section>
+<section class="shelf" aria-label="Cookbooks">
+<a href="https://hayleys.world/books/air-fryer"><img src="https://hayleys.world/img/home5/bc-1.png" alt="Air Fryer"><b>Air Fryer</b></a>
+<a href="https://hayleys.world/books/easy-dinners"><img src="https://hayleys.world/img/home5/bc-2.png" alt="Easy Dinners"><b>Easy Dinners</b></a>
+<a href="https://hayleys.world/books/slow-cooker"><img src="https://hayleys.world/img/home5/bc-3.png" alt="Slow Cooker"><b>Slow Cooker</b></a>
+<a href="https://hayleys.world/books/weeknight-wins"><img src="https://hayleys.world/img/home5/bc-4.png" alt="Weeknight Wins"><b>Weeknight Wins</b></a>
+</section>
+<section class="plan">
+<h2>Five dinners. Sorted.</h2>
+<p>A free 5-day plan, and one shopping list.</p>
+<form action="https://mail.us3.list-manage.com/subscribe/post?u=5a03d2cd990c07a76cdd78fef&id=51bf456742&f_id=00aeb6e3f0" method="post" target="_blank">
+<input type="email" name="EMAIL" placeholder="Your email address" required autocomplete="email">
+<input type="hidden" name="tags" value="3738154">
+<button class="btn solid" type="submit">Send me the plan</button>
+</form>
+<p class="fine">Unsubscribe any time.</p>
+</section>
+</body>
+</html>
